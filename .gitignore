@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Entornos virtuales
+.venv/
+venv/
+.env
+
+# Dataset
+data/*
+!data/README.md
+
+# Modelos entrenados
+models/*.keras
+models/*.h5
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Archivos temporales
+.DS_Store
+Thumbs.db
+
+# Visual Studio Code
+.vscode/
+
+# Resultados temporales
+results/tmp/
