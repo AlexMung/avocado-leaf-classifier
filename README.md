@@ -89,7 +89,7 @@ exactitud respecto a la CNN básica.
 
 **MobileNetV2**
 
-![Matriz de confusión MobileNetV2](results/mobilenetv2/confusion_matrix.png)
+![Matriz de confusión MobileNetV2](results/mobilenetV2/confusion_matrix.png)
 
 ### Curvas de entrenamiento
 
