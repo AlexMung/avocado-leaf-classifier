@@ -99,7 +99,7 @@ exactitud respecto a la CNN básica.
 
 **MobileNetV2**
 
-![Entrenamiento MobileNetV2](results/mobilenetv2/training_curves.png)
+![Entrenamiento MobileNetV2](results/mobilenetV2/training_curves.png)
 
 
 ## 5. Tecnologías utilizadas
