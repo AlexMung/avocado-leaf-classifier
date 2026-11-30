@@ -1,0 +1,21 @@
+{
+    "model": "CNN b\u00e1sica",
+    "model_file": "best_model.keras",
+    "test_samples": 66,
+    "positive_class": "Healthy",
+    "threshold": 0.5,
+    "accuracy": 0.45454545454545453,
+    "precision": 0.45161290322580644,
+    "recall": 0.42424242424242425,
+    "f1_score": 0.4375,
+    "confusion_matrix": [
+        [
+            16,
+            17
+        ],
+        [
+            19,
+            14
+        ]
+    ]
+}

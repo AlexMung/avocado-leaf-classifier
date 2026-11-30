@@ -1,0 +1,16 @@
+
+.venv/
+.git/
+.gitignore
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+notebooks/
+data/
+results/
+tests/
+src/
+models/best_model.keras
+models/cnn_avocado.keras
+models/mobilenet_best.keras
+models/mobilenet_head_best.keras

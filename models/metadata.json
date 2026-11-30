@@ -1,0 +1,14 @@
+{
+    "model_name": "CNN Avocado",
+    "image_size": [
+        224,
+        224
+    ],
+    "class_names": [
+        "Disease",
+        "Healthy"
+    ],
+    "positive_class": "Healthy",
+    "threshold": 0.5,
+    "seed": 42
+}

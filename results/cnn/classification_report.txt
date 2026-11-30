@@ -1,0 +1,8 @@
+              precision    recall  f1-score   support
+
+     Disease       0.46      0.48      0.47        33
+     Healthy       0.45      0.42      0.44        33
+
+    accuracy                           0.45        66
+   macro avg       0.45      0.45      0.45        66
+weighted avg       0.45      0.45      0.45        66

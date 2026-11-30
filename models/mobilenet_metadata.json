@@ -1,0 +1,15 @@
+{
+    "model_name": "MobileNetV2",
+    "image_size": [
+        224,
+        224
+    ],
+    "class_names": [
+        "Disease",
+        "Healthy"
+    ],
+    "positive_class": "Healthy",
+    "threshold": 0.5,
+    "preprocessing": "mobilenet_v2_preprocess_input",
+    "preprocessing_in_model": true
+}
